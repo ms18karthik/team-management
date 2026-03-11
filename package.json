@@ -1,0 +1,43 @@
+{
+  "name": "@unbxd/team-management",
+  "version": "1.0.0",
+  "description": "Reusable React components and hooks for General Information and Team Management sections of user profiles.",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "files": [
+    "src"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "scripts": {
+    "lint": "eslint src --ext .js,.jsx",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react",
+    "hooks",
+    "components",
+    "profile",
+    "team-management",
+    "unbxd"
+  ],
+  "author": "Unbxd",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unbxd/team-management.git"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0",
+    "@unbxd-ui/unbxd-react-components": ">=0.3.0"
+  },
+  "devDependencies": {
+    "babel-eslint": "^10.0.3",
+    "eslint": "^6.7.2",
+    "eslint-plugin-babel": "^5.3.0",
+    "eslint-plugin-react": "^7.17.0",
+    "eslint-plugin-react-hooks": "^2.5.0"
+  }
+}
